@@ -79,7 +79,7 @@ local function override_ui_select()
 
   vim.ui.select = function(items, opts, on_choice)
     if select_ui then
-      -- ensure single ui.input operation
+      -- ensure single ui.select operation
       vim.api.nvim_err_writeln("busy: another select is pending!")
       return
     end
