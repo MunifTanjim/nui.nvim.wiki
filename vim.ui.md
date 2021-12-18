@@ -1,6 +1,9 @@
 ## `vim.ui.input`
 
 ```lua
+local Input = require("nui.input")
+local event = require("nui.utils.autocmd").event
+
 local function override_ui_input()
   local input_ui
 
@@ -74,6 +77,9 @@ end
 ## `vim.ui.select`
 
 ```lua
+local Menu = require("nui.menu")
+local event = require("nui.utils.autocmd").event
+
 local function override_ui_select()
   local select_ui = nil
 
