@@ -26,14 +26,6 @@ local function override_ui_input()
     local default_value = opts.default
 
     input_ui = Input({
-      border = {
-        style = "rounded",
-        highlight = "Normal",
-        text = {
-          top = border_top_text,
-          top_align = "left",
-        },
-      },
       relative = "cursor",
       position = {
         row = 1,
@@ -43,16 +35,24 @@ local function override_ui_input()
         -- minimum width 20
         width = math.max(20, type(default_value) == "string" and #default_value or 0),
       },
+      border = {
+        style = "rounded",
+        highlight = "Normal",
+        text = {
+          top = border_top_text,
+          top_align = "left",
+        },
+      },
       win_options = {
         winhighlight = "Normal:Normal",
       },
     }, {
       default_value = default_value,
-      on_submit = function(value)
-        on_done(value)
-      end,
       on_close = function()
         on_done(nil)
+      end,
+      on_submit = function(value)
+        on_done(value)
       end,
     })
 
