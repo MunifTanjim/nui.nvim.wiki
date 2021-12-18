@@ -111,8 +111,9 @@ local function override_ui_select()
       }
     end
 
-    local menu_items = {}
     local max_width = vim.api.nvim_win_get_width(0)
+
+    local menu_items = {}
     for index, item in ipairs(items) do
       item.index = index
       local item_text = string.sub(format_item(item), 0, max_width - 2)
