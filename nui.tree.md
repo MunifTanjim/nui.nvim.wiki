@@ -1,6 +1,6 @@
 ## Examples
 
-**Example from PR [#49](https://github.com/MunifTanjim/nui.nvim/pull/49)**
+### Example from PR [#49](https://github.com/MunifTanjim/nui.nvim/pull/49)
 
 ```lua
 local NuiTree = require("nui.tree")
