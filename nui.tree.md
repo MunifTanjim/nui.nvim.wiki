@@ -125,6 +125,8 @@ end, map_options)
 tree:render()
 ```
 
+## Guides
+
 ### How to get all expanded nodes?
 
 ```lua
