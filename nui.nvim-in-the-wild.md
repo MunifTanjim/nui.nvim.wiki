@@ -1,3 +1,4 @@
+- [nagy135/capture-nvim](https://github.com/nagy135/capture-nvim)
 - [CosmicNvim/cosmic-ui](https://github.com/CosmicNvim/cosmic-ui)
 - [stevearc/dressing.nvim](https://github.com/stevearc/dressing.nvim)
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
