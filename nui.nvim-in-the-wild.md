@@ -5,6 +5,7 @@
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
 - [jameshiew/nvim-magic](https://github.com/jameshiew/nvim-magic)
+- [AckslD/nvim-pytrize.lua](https://github.com/AckslD/nvim-pytrize.lua)
 - [alexzanderr/nvim-treesitter-statusline](https://github.com/alexzanderr/nvim-treesitter-statusline)
 - [vuki656/package-info.nvim](https://github.com/vuki656/package-info.nvim)
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
