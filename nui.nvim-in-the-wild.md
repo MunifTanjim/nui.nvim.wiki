@@ -3,6 +3,7 @@
 - [stevearc/dressing.nvim](https://github.com/stevearc/dressing.nvim)
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
+- [smzm/hydrovim](https://github.com/smzm/hydrovim)
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
 - [jameshiew/nvim-magic](https://github.com/jameshiew/nvim-magic)
 - [AckslD/nvim-pytrize.lua](https://github.com/AckslD/nvim-pytrize.lua)
