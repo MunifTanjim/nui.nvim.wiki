@@ -107,11 +107,12 @@ end, map_options)
 -- add new node under current node
 split:map("n", "a", function()
   local node = tree:get_node()
-  tree:add_nodes({
+  tree:add_node(
     NuiTree.Node({ text = "d" }, {
       NuiTree.Node({ text = "d-1" }),
     }),
-  }, node:get_id())
+    node:get_id()
+  )
   tree:render()
 end, map_options)
 
