@@ -153,3 +153,20 @@ local function get_expanded_nodes(tree)
   return nodes
 end
 ```
+
+### How to collapse all nodes?
+
+Building upon the prior example, you can then collapse all nodes with:
+
+```lua
+local function collapse_all_nodes(tree)
+  local expanded = get_expanded_nodes(tree)
+  for _, id in ipairs(expanded) do
+    local node = tree:get_node(id)
+    node:collapse(id)
+  end
+  -- If you want to expand the root
+  -- local root = tree:get_nodes()[1]
+  -- root:expand()
+end
+```
