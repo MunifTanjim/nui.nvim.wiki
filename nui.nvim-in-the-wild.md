@@ -13,3 +13,4 @@
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
 - [madskjeldgaard/sc-scratchpad.nvim](https://github.com/madskjeldgaard/sc-scratchpad.nvim)
 - [VonHeikemen/searchbox.nvim](https://github.com/VonHeikemen/searchbox.nvim)
+- [yuki-yano/tsnip.nvim](https://github.com/yuki-yano/tsnip.nvim)
