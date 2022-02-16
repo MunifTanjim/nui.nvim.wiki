@@ -14,5 +14,7 @@
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
 - [madskjeldgaard/sc-scratchpad.nvim](https://github.com/madskjeldgaard/sc-scratchpad.nvim)
 - [VonHeikemen/searchbox.nvim](https://github.com/VonHeikemen/searchbox.nvim)
+- [arnarg/todo-prompt.nvim(https://github.com/arnarg/todo-prompt.nvim)
+- [arnarg/todotxt.nvim](https://github.com/arnarg/todotxt.nvim)
 - [yuki-yano/tsnip.nvim](https://github.com/yuki-yano/tsnip.nvim)
 - [fhill2/xplr.nvim](https://github.com/fhill2/xplr.nvim)
