@@ -1,3 +1,5 @@
+_(sorted alphabetically by the repository name)_
+
 - [nagy135/capture-nvim](https://github.com/nagy135/capture-nvim)
 - [pwntester/codeql.nvim](https://github.com/pwntester/codeql.nvim)
 - [xeluxee/competitest.nvim](https://github.com/xeluxee/competitest.nvim)
@@ -14,8 +16,10 @@
 - [vuki656/package-info.nvim](https://github.com/vuki656/package-info.nvim)
 - [guysherman/pg.nvim](https://github.com/guysherman/pg.nvim)
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
+- [vonPB/qt.nvim](https://github.com/vonPB/qt.nvim)
 - [madskjeldgaard/sc-scratchpad.nvim](https://github.com/madskjeldgaard/sc-scratchpad.nvim)
 - [VonHeikemen/searchbox.nvim](https://github.com/VonHeikemen/searchbox.nvim)
+- [andreadev-it/timetrap.nvim](https://github.com/andreadev-it/timetrap.nvim)
 - [arnarg/todo-prompt.nvim](https://github.com/arnarg/todo-prompt.nvim)
 - [arnarg/todotxt.nvim](https://github.com/arnarg/todotxt.nvim)
 - [yuki-yano/tsnip.nvim](https://github.com/yuki-yano/tsnip.nvim)
