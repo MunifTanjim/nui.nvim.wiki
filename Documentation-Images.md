@@ -13,3 +13,7 @@
 # Split
 
 ![Split GIF](media/split.gif)
+
+# Layout
+
+![Layout GIF](media/layout.gif)
