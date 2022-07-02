@@ -4,6 +4,7 @@ _(sorted alphabetically by the repository name)_
 - [pwntester/codeql.nvim](https://github.com/pwntester/codeql.nvim)
 - [xeluxee/competitest.nvim](https://github.com/xeluxee/competitest.nvim)
 - [CosmicNvim/cosmic-ui](https://github.com/CosmicNvim/cosmic-ui)
+- [cseickel/diagnostic-window.nvim](https://github.com/cseickel/diagnostic-window.nvim)
 - [stevearc/dressing.nvim](https://github.com/stevearc/dressing.nvim)
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
