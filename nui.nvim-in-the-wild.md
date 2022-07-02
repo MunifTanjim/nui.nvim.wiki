@@ -8,6 +8,7 @@ _(sorted alphabetically by the repository name)_
 - [louishuyng/draft-buff](https://github.com/louishuyng/draft-buff)
 - [stevearc/dressing.nvim](https://github.com/stevearc/dressing.nvim)
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
+- [SCJangra/files-nvim](https://github.com/SCJangra/files-nvim)
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
 - [smzm/hydrovim](https://github.com/smzm/hydrovim)
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
