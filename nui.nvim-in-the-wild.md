@@ -25,5 +25,6 @@ _(sorted alphabetically by the repository name)_
 - [andreadev-it/timetrap.nvim](https://github.com/andreadev-it/timetrap.nvim)
 - [arnarg/todo-prompt.nvim](https://github.com/arnarg/todo-prompt.nvim)
 - [arnarg/todotxt.nvim](https://github.com/arnarg/todotxt.nvim)
+- [PSebaRaj/tomatotimer.nvim](https://github.com/PSebaRaj/tomatotimer.nvim)
 - [yuki-yano/tsnip.nvim](https://github.com/yuki-yano/tsnip.nvim)
 - [fhill2/xplr.nvim](https://github.com/fhill2/xplr.nvim)
