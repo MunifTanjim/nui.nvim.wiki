@@ -5,6 +5,7 @@ _(sorted alphabetically by the repository name)_
 - [xeluxee/competitest.nvim](https://github.com/xeluxee/competitest.nvim)
 - [CosmicNvim/cosmic-ui](https://github.com/CosmicNvim/cosmic-ui)
 - [cseickel/diagnostic-window.nvim](https://github.com/cseickel/diagnostic-window.nvim)
+- [X3eRo0/dired.nvim](https://github.com/X3eRo0/dired.nvim)
 - [louishuyng/draft-buff](https://github.com/louishuyng/draft-buff)
 - [stevearc/dressing.nvim](https://github.com/stevearc/dressing.nvim)
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
