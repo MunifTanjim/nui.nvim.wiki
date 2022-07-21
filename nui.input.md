@@ -3,29 +3,38 @@
 ### Implement Secret Input
 
 ```lua
-local function apply_secret_input_conceal(input, options)
-  options = options or {}
-  if type(options.conceal_char) == "nil" then
-    options.conceal_char = "*"
-  end
+local SecretInput = Input:extend("SecretInput")
 
-  assert(input.bufnr and input.winid, "input is not mounted")
+function SecretInput:init(popup_options, options)
   assert(
     not options.conceal_char or vim.api.nvim_strwidth(options.conceal_char) == 1,
     "conceal_char must be a single char"
   )
 
-  vim.api.nvim_win_set_option(input.winid, "conceallevel", 2)
-  vim.api.nvim_win_set_option(input.winid, "concealcursor", "nvi")
+  popup_options.win_options = vim.tbl_deep_extend("force", popup_options.win_options or {}, {
+    conceallevel = 2,
+    concealcursor = "nvi",
+  })
 
-  vim.api.nvim_buf_call(input.bufnr, function()
+  SecretInput.super.init(self, popup_options, options)
+
+  self._.conceal_char = type(options.conceal_char) == "nil" and "*" or options.conceal_char
+end
+
+function SecretInput:mount()
+  SecretInput.super.mount(self)
+
+  local conceal_char = self._.conceal_char
+  local prompt_length = vim.api.nvim_strwidth(vim.fn.prompt_getprompt(self.bufnr))
+
+  vim.api.nvim_buf_call(self.bufnr, function()
     vim.cmd(string.format(
       [[
         syn region SecretValue start=/^/ms=s+%s end=/$/ contains=SecretChar
         syn match SecretChar /./ contained conceal %s
       ]],
-      options.prompt_length or 2,
-      options.conceal_char and "cchar=" .. (options.conceal_char or "*") or ""
+      prompt_length,
+      conceal_char and "cchar=" .. (conceal_char or "*") or ""
     ))
   end)
 end
@@ -35,11 +44,17 @@ end
 
 ```lua
 -- conceal secret characters with `*`
-apply_secret_input_conceal(input)
+local input = SecretInput(popup_options, options)
 
 -- conceal secret characters with `x`
-apply_secret_input_conceal(input, { conceal_char = "x" })
+local input = SecretInput(popup_options, {
+  conceal_char = "x",
+  -- other input options
+})
 
 -- completely hide secret characters
-apply_secret_input_conceal(input, { conceal_char = false })
+local input = SecretInput(popup_options, {
+  conceal_char = false,
+  -- other input options
+})
 ```
