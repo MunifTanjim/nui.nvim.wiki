@@ -1,6 +1,6 @@
 ## Guides
 
-### Implement Secret Input
+### SecretInput Component
 
 ```lua
 local SecretInput = Input:extend("SecretInput")
