@@ -13,6 +13,7 @@ _(sorted alphabetically by the repository name)_
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
 - [smzm/hydrovim](https://github.com/smzm/hydrovim)
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
+- [52617365/nvimanki](https://github.com/52617365/nvimanki)
 - [dgrbrady/nvim-docker](https://github.com/dgrbrady/nvim-docker)
 - [jameshiew/nvim-magic](https://github.com/jameshiew/nvim-magic)
 - [AckslD/nvim-pytrize.lua](https://github.com/AckslD/nvim-pytrize.lua)
