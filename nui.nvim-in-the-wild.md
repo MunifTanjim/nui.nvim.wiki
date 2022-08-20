@@ -14,6 +14,7 @@ _(sorted alphabetically by the repository name)_
 - [smzm/hydrovim](https://github.com/smzm/hydrovim)
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
 - [dbinagi/nomodoro](https://github.com/dbinagi/nomodoro)
+- [nullishamy/nvim-compile](https://github.com/nullishamy/nvim-compile)
 - [52617365/nvimanki](https://github.com/52617365/nvimanki)
 - [dgrbrady/nvim-docker](https://github.com/dgrbrady/nvim-docker)
 - [martineausimon/nvim-lilypond-suite](https://github.com/martineausimon/nvim-lilypond-suite)
