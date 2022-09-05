@@ -1,5 +1,6 @@
 _(sorted alphabetically by the repository name)_
 
+- [ardanlabs/ardango.nvim](https://github.com/ardanlabs/ardango.nvim)
 - [nagy135/capture-nvim](https://github.com/nagy135/capture-nvim)
 - [pwntester/codeql.nvim](https://github.com/pwntester/codeql.nvim)
 - [xeluxee/competitest.nvim](https://github.com/xeluxee/competitest.nvim)
