@@ -1,5 +1,6 @@
 _(sorted alphabetically by the repository name)_
 
+- [aznhe21/actions-preview.nvim](https://github.com/aznhe21/actions-preview.nvim)
 - [ardanlabs/ardango.nvim](https://github.com/ardanlabs/ardango.nvim)
 - [nagy135/capture-nvim](https://github.com/nagy135/capture-nvim)
 - [pwntester/codeql.nvim](https://github.com/pwntester/codeql.nvim)
@@ -12,8 +13,12 @@ _(sorted alphabetically by the repository name)_
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
 - [SCJangra/files-nvim](https://github.com/SCJangra/files-nvim)
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
+- [0ql/google_search.nvim](https://github.com/0ql/google_search.nvim)
 - [smzm/hydrovim](https://github.com/smzm/hydrovim)
+- [zhoupro/lsp_calltree](https://github.com/zhoupro/lsp_calltree)
+- [zhoupro/md-image-paste](https://github.com/zhoupro/md-image-paste)
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
+- [folke/noice.nvim](https://github.com/folke/noice.nvim)
 - [dbinagi/nomodoro](https://github.com/dbinagi/nomodoro)
 - [nullishamy/nvim-compile](https://github.com/nullishamy/nvim-compile)
 - [52617365/nvimanki](https://github.com/52617365/nvimanki)
@@ -24,6 +29,7 @@ _(sorted alphabetically by the repository name)_
 - [bennypowers/nvim-regexplainer](https://github.com/bennypowers/nvim-regexplainer)
 - [alexzanderr/nvim-treesitter-statusline](https://github.com/alexzanderr/nvim-treesitter-statusline)
 - [vuki656/package-info.nvim](https://github.com/vuki656/package-info.nvim)
+- [jghauser/papis.nvim](https://github.com/jghauser/papis.nvim)
 - [guysherman/pg.nvim](https://github.com/guysherman/pg.nvim)
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
 - [vonPB/qt.nvim](https://github.com/vonPB/qt.nvim)
