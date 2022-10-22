@@ -6,6 +6,7 @@ _(sorted alphabetically by the repository name)_
 - [pwntester/codeql.nvim](https://github.com/pwntester/codeql.nvim)
 - [xeluxee/competitest.nvim](https://github.com/xeluxee/competitest.nvim)
 - [CosmicNvim/cosmic-ui](https://github.com/CosmicNvim/cosmic-ui)
+- [madskjeldgaard/cppman.nvim](https://github.com/madskjeldgaard/cppman.nvim)
 - [cseickel/diagnostic-window.nvim](https://github.com/cseickel/diagnostic-window.nvim)
 - [X3eRo0/dired.nvim](https://github.com/X3eRo0/dired.nvim)
 - [louishuyng/draft-buff](https://github.com/louishuyng/draft-buff)
