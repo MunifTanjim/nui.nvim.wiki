@@ -10,6 +10,7 @@ _(sorted alphabetically by the repository name)_
 - [X3eRo0/dired.nvim](https://github.com/X3eRo0/dired.nvim)
 - [louishuyng/draft-buff](https://github.com/louishuyng/draft-buff)
 - [stevearc/dressing.nvim](https://github.com/stevearc/dressing.nvim)
+- [google/executor.nvim](https://github.com/google/executor.nvim)
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
 - [SCJangra/files-nvim](https://github.com/SCJangra/files-nvim)
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
