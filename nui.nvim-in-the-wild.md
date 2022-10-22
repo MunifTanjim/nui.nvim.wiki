@@ -41,4 +41,5 @@ _(sorted alphabetically by the repository name)_
 - [arnarg/todotxt.nvim](https://github.com/arnarg/todotxt.nvim)
 - [PSebaRaj/tomatotimer.nvim](https://github.com/PSebaRaj/tomatotimer.nvim)
 - [yuki-yano/tsnip.nvim](https://github.com/yuki-yano/tsnip.nvim)
+- [loganswartz/updoc.nvim](https://github.com/loganswartz/updoc.nvim)
 - [fhill2/xplr.nvim](https://github.com/fhill2/xplr.nvim)
