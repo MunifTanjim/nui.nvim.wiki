@@ -22,6 +22,7 @@ _(sorted alphabetically by the repository name)_
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
 - [folke/noice.nvim](https://github.com/folke/noice.nvim)
 - [dbinagi/nomodoro](https://github.com/dbinagi/nomodoro)
+- [MunifTanjim/nougat.nvim](https://github.com/MunifTanjim/nougat.nvim)
 - [nullishamy/nvim-compile](https://github.com/nullishamy/nvim-compile)
 - [52617365/nvimanki](https://github.com/52617365/nvimanki)
 - [dgrbrady/nvim-docker](https://github.com/dgrbrady/nvim-docker)
