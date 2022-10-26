@@ -17,6 +17,7 @@ _(sorted alphabetically by the repository name)_
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
 - [0ql/google_search.nvim](https://github.com/0ql/google_search.nvim)
 - [smzm/hydrovim](https://github.com/smzm/hydrovim)
+- [ShinKage/idris2-nvim](https://github.com/ShinKage/idris2-nvim)
 - [zhoupro/lsp_calltree](https://github.com/zhoupro/lsp_calltree)
 - [zhoupro/md-image-paste](https://github.com/zhoupro/md-image-paste)
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
