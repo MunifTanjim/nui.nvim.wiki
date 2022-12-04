@@ -34,6 +34,7 @@ _(sorted alphabetically by the repository name)_
 - [AckslD/nvim-pytrize.lua](https://github.com/AckslD/nvim-pytrize.lua)
 - [bennypowers/nvim-regexplainer](https://github.com/bennypowers/nvim-regexplainer)
 - [alexzanderr/nvim-treesitter-statusline](https://github.com/alexzanderr/nvim-treesitter-statusline)
+- [shunsuke6/nvim-yoshi](https://github.com/shunsuke6/nvim-yoshi)
 - [vuki656/package-info.nvim](https://github.com/vuki656/package-info.nvim)
 - [jghauser/papis.nvim](https://github.com/jghauser/papis.nvim)
 - [guysherman/pg.nvim](https://github.com/guysherman/pg.nvim)
