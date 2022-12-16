@@ -3,6 +3,7 @@ _(sorted alphabetically by the repository name)_
 - [aznhe21/actions-preview.nvim](https://github.com/aznhe21/actions-preview.nvim)
 - [ardanlabs/ardango.nvim](https://github.com/ardanlabs/ardango.nvim)
 - [MaximilianLloyd/ascii.nvim](https://github.com/MaximilianLloyd/ascii.nvim)
+- [mskelton/bandit.nvim](https://github.com/mskelton/bandit.nvim)
 - [nagy135/capture-nvim](https://github.com/nagy135/capture-nvim)
 - [jackMort/ChatGPT.nvim](https://github.com/jackMort/ChatGPT.nvim)
 - [pwntester/codeql.nvim](https://github.com/pwntester/codeql.nvim)
