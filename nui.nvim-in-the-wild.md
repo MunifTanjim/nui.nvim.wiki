@@ -25,6 +25,7 @@ _(sorted alphabetically by the repository name)_
 - [lvim-tech/lvim-linguistics](https://github.com/lvim-tech/lvim-linguistics)
 - [zhoupro/md-image-paste](https://github.com/zhoupro/md-image-paste)
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
+- [dense-analysis/neural](https://github.com/dense-analysis/neural)
 - [folke/noice.nvim](https://github.com/folke/noice.nvim)
 - [dbinagi/nomodoro](https://github.com/dbinagi/nomodoro)
 - [MunifTanjim/nougat.nvim](https://github.com/MunifTanjim/nougat.nvim)
