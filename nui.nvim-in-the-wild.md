@@ -40,6 +40,7 @@ _(sorted alphabetically by the repository name)_
 - [vuki656/package-info.nvim](https://github.com/vuki656/package-info.nvim)
 - [jghauser/papis.nvim](https://github.com/jghauser/papis.nvim)
 - [guysherman/pg.nvim](https://github.com/guysherman/pg.nvim)
+- [jackMort/pommodoro-clock.nvim](https://github.com/jackMort/pommodoro-clock.nvim)
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
 - [vonPB/qt.nvim](https://github.com/vonPB/qt.nvim)
 - [madskjeldgaard/sc-scratchpad.nvim](https://github.com/madskjeldgaard/sc-scratchpad.nvim)
