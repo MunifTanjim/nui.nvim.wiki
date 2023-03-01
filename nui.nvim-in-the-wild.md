@@ -39,6 +39,7 @@ _(sorted alphabetically by the repository name)_
 - [shunsuke6/nvim-yoshi](https://github.com/shunsuke6/nvim-yoshi)
 - [vuki656/package-info.nvim](https://github.com/vuki656/package-info.nvim)
 - [jghauser/papis.nvim](https://github.com/jghauser/papis.nvim)
+- [giusgad/pets.nvim](https://github.com/giusgad/pets.nvim)
 - [guysherman/pg.nvim](https://github.com/guysherman/pg.nvim)
 - [jackMort/pommodoro-clock.nvim](https://github.com/jackMort/pommodoro-clock.nvim)
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
