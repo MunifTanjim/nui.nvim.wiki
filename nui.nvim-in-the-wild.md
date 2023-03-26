@@ -33,6 +33,7 @@ _(sorted alphabetically by the repository name)_
 - [dgrbrady/nvim-docker](https://github.com/dgrbrady/nvim-docker)
 - [martineausimon/nvim-lilypond-suite](https://github.com/martineausimon/nvim-lilypond-suite)
 - [jameshiew/nvim-magic](https://github.com/jameshiew/nvim-magic)
+- [SmiteshP/nvim-navbuddy](https://github.com/SmiteshP/nvim-navbuddy)
 - [AckslD/nvim-pytrize.lua](https://github.com/AckslD/nvim-pytrize.lua)
 - [bennypowers/nvim-regexplainer](https://github.com/bennypowers/nvim-regexplainer)
 - [alexzanderr/nvim-treesitter-statusline](https://github.com/alexzanderr/nvim-treesitter-statusline)
