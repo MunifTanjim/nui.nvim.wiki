@@ -25,6 +25,7 @@ _(sorted alphabetically by the repository name)_
 - [zhoupro/lsp_calltree](https://github.com/zhoupro/lsp_calltree)
 - [lvim-tech/lvim-linguistics](https://github.com/lvim-tech/lvim-linguistics)
 - [zhoupro/md-image-paste](https://github.com/zhoupro/md-image-paste)
+- [Bryley/neoai.nvim](https://github.com/Bryley/neoai.nvim)
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
 - [dense-analysis/neural](https://github.com/dense-analysis/neural)
 - [folke/noice.nvim](https://github.com/folke/noice.nvim)
