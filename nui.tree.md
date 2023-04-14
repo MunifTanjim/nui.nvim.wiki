@@ -9,6 +9,7 @@
 ```lua
 local NuiTree = require("nui.tree")
 local Split = require("nui.split")
+local NuiLine = require("nui.line")
 
 local split = Split({
   relative = "win",
