@@ -6,7 +6,6 @@ _(sorted alphabetically by the repository name)_
 - [nagy135/capture-nvim](https://github.com/nagy135/capture-nvim)
 - [jackMort/ChatGPT.nvim](https://github.com/jackMort/ChatGPT.nvim)
 - [dpayne/CodeGPT.nvim](https://github.com/dpayne/CodeGPT.nvim)
-- [jcdickinson/codeium.nvim](https://github.com/jcdickinson/codeium.nvim)
 - [pwntester/codeql.nvim](https://github.com/pwntester/codeql.nvim)
 - [xeluxee/competitest.nvim](https://github.com/xeluxee/competitest.nvim)
 - [CosmicNvim/cosmic-ui](https://github.com/CosmicNvim/cosmic-ui)
