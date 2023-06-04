@@ -18,6 +18,7 @@ _(sorted alphabetically by the repository name)_
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
 - [SCJangra/files-nvim](https://github.com/SCJangra/files-nvim)
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
+- [harrisoncramer/gitlab.nvim](https://github.com/harrisoncramer/gitlab.nvim)
 - [0ql/google_search.nvim](https://github.com/0ql/google_search.nvim)
 - [smzm/hydrovim](https://github.com/smzm/hydrovim)
 - [ShinKage/idris2-nvim](https://github.com/ShinKage/idris2-nvim)
