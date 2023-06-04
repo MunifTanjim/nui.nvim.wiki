@@ -50,6 +50,7 @@ _(sorted alphabetically by the repository name)_
 - [madskjeldgaard/sc-scratchpad.nvim](https://github.com/madskjeldgaard/sc-scratchpad.nvim)
 - [Ostralyan/scribe.nvim](https://github.com/Ostralyan/scribe.nvim)
 - [VonHeikemen/searchbox.nvim](https://github.com/VonHeikemen/searchbox.nvim)
+- [GeekMasher/securitree.nvim](https://github.com/GeekMasher/securitree.nvim)
 - [andreadev-it/timetrap.nvim](https://github.com/andreadev-it/timetrap.nvim)
 - [arnarg/todo-prompt.nvim](https://github.com/arnarg/todo-prompt.nvim)
 - [arnarg/todotxt.nvim](https://github.com/arnarg/todotxt.nvim)
