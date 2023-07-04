@@ -47,6 +47,7 @@ _(sorted alphabetically by the repository name)_
 - [jghauser/papis.nvim](https://github.com/jghauser/papis.nvim)
 - [giusgad/pets.nvim](https://github.com/giusgad/pets.nvim)
 - [guysherman/pg.nvim](https://github.com/guysherman/pg.nvim)
+- [darksinge/plink.nvim](https://github.com/darksinge/plink.nvim)
 - [jackMort/pommodoro-clock.nvim](https://github.com/jackMort/pommodoro-clock.nvim)
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
 - [vonPB/qt.nvim](https://github.com/vonPB/qt.nvim)
