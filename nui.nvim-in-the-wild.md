@@ -1,6 +1,7 @@
 _(sorted alphabetically by the repository name)_
 
 - [aznhe21/actions-preview.nvim](https://github.com/aznhe21/actions-preview.nvim)
+- [yuki-yano/ai-review.nvim](https://github.com/yuki-yano/ai-review.nvim)
 - [ardanlabs/ardango.nvim](https://github.com/ardanlabs/ardango.nvim)
 - [MaximilianLloyd/ascii.nvim](https://github.com/MaximilianLloyd/ascii.nvim)
 - [nagy135/capture-nvim](https://github.com/nagy135/capture-nvim)
