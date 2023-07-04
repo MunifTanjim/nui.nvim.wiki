@@ -36,6 +36,7 @@ _(sorted alphabetically by the repository name)_
 - [nullishamy/nvim-compile](https://github.com/nullishamy/nvim-compile)
 - [kndndrj/nvim-dbee](https://github.com/kndndrj/nvim-dbee)
 - [dgrbrady/nvim-docker](https://github.com/dgrbrady/nvim-docker)
+- [olrtg/nvim-i18n](https://github.com/olrtg/nvim-i18n)
 - [martineausimon/nvim-lilypond-suite](https://github.com/martineausimon/nvim-lilypond-suite)
 - [jameshiew/nvim-magic](https://github.com/jameshiew/nvim-magic)
 - [SmiteshP/nvim-navbuddy](https://github.com/SmiteshP/nvim-navbuddy)
