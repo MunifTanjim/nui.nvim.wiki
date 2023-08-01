@@ -35,6 +35,7 @@ _(sorted alphabetically by the repository name)_
 - [folke/noice.nvim](https://github.com/folke/noice.nvim)
 - [dbinagi/nomodoro](https://github.com/dbinagi/nomodoro)
 - [52617365/nvimanki](https://github.com/52617365/nvimanki)
+- [martineausimon/nvim-bard](https://github.com/martineausimon/nvim-bard)
 - [nullishamy/nvim-compile](https://github.com/nullishamy/nvim-compile)
 - [kndndrj/nvim-dbee](https://github.com/kndndrj/nvim-dbee)
 - [dgrbrady/nvim-docker](https://github.com/dgrbrady/nvim-docker)
