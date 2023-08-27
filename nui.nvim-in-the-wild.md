@@ -22,6 +22,7 @@ _(sorted alphabetically by the repository name)_
 - [topaxi/gh-actions.nvim](https://github.com/topaxi/gh-actions.nvim)
 - [harrisoncramer/gitlab.nvim](https://github.com/harrisoncramer/gitlab.nvim)
 - [0ql/google_search.nvim](https://github.com/0ql/google_search.nvim)
+- [m4xshen/hardtime.nvim](https://github.com/m4xshen/hardtime.nvim)
 - [smzm/hydrovim](https://github.com/smzm/hydrovim)
 - [ShinKage/idris2-nvim](https://github.com/ShinKage/idris2-nvim)
 - [adalessa/laravel.nvim](https://github.com/adalessa/laravel.nvim)
