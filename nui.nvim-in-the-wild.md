@@ -56,6 +56,7 @@ _(sorted alphabetically by the repository name)_
 - [jackMort/pommodoro-clock.nvim](https://github.com/jackMort/pommodoro-clock.nvim)
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
 - [vonPB/qt.nvim](https://github.com/vonPB/qt.nvim)
+- [amitds1997/remote-nvim.nvim](https://github.com/amitds1997/remote-nvim.nvim)
 - [madskjeldgaard/sc-scratchpad.nvim](https://github.com/madskjeldgaard/sc-scratchpad.nvim)
 - [Ostralyan/scribe.nvim](https://github.com/Ostralyan/scribe.nvim)
 - [VonHeikemen/searchbox.nvim](https://github.com/VonHeikemen/searchbox.nvim)
