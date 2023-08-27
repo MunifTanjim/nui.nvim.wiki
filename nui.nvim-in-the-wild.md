@@ -68,5 +68,4 @@ _(sorted alphabetically by the repository name)_
 - [PSebaRaj/tomatotimer.nvim](https://github.com/PSebaRaj/tomatotimer.nvim)
 - [yuki-yano/tsnip.nvim](https://github.com/yuki-yano/tsnip.nvim)
 - [loganswartz/updoc.nvim](https://github.com/loganswartz/updoc.nvim)
-- [Mythos-404/xmake.nvim](https://github.com/Mythos-404/xmake.nvim)
 - [fhill2/xplr.nvim](https://github.com/fhill2/xplr.nvim)
