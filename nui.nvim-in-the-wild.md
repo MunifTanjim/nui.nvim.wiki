@@ -48,6 +48,7 @@ _(sorted alphabetically by the repository name)_
 - [bennypowers/nvim-regexplainer](https://github.com/bennypowers/nvim-regexplainer)
 - [alexzanderr/nvim-treesitter-statusline](https://github.com/alexzanderr/nvim-treesitter-statusline)
 - [shunsuke6/nvim-yoshi](https://github.com/shunsuke6/nvim-yoshi)
+- [aminroosta/openai.vim](https://github.com/aminroosta/openai.vim)
 - [vuki656/package-info.nvim](https://github.com/vuki656/package-info.nvim)
 - [jghauser/papis.nvim](https://github.com/jghauser/papis.nvim)
 - [giusgad/pets.nvim](https://github.com/giusgad/pets.nvim)
