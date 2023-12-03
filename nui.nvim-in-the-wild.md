@@ -58,6 +58,7 @@ _(sorted alphabetically by the repository name)_
 - [wthollingsworth/pomodoro.nvim](https://github.com/wthollingsworth/pomodoro.nvim)
 - [vonPB/qt.nvim](https://github.com/vonPB/qt.nvim)
 - [amitds1997/remote-nvim.nvim](https://github.com/amitds1997/remote-nvim.nvim)
+- [nvim-neorocks/rocks.nvim](https://github.com/nvim-neorocks/rocks.nvim)
 - [madskjeldgaard/sc-scratchpad.nvim](https://github.com/madskjeldgaard/sc-scratchpad.nvim)
 - [Ostralyan/scribe.nvim](https://github.com/Ostralyan/scribe.nvim)
 - [VonHeikemen/searchbox.nvim](https://github.com/VonHeikemen/searchbox.nvim)
