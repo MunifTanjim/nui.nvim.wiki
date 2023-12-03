@@ -27,6 +27,7 @@ _(sorted alphabetically by the repository name)_
 - [smzm/hydrovim](https://github.com/smzm/hydrovim)
 - [ShinKage/idris2-nvim](https://github.com/ShinKage/idris2-nvim)
 - [adalessa/laravel.nvim](https://github.com/adalessa/laravel.nvim)
+- [kawre/leetcode.nvim](https://github.com/kawre/leetcode.nvim)
 - [zhoupro/lsp_calltree](https://github.com/zhoupro/lsp_calltree)
 - [lvim-tech/lvim-linguistics](https://github.com/lvim-tech/lvim-linguistics)
 - [zhoupro/md-image-paste](https://github.com/zhoupro/md-image-paste)
