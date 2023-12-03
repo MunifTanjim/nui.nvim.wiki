@@ -65,6 +65,7 @@ _(sorted alphabetically by the repository name)_
 - [Ostralyan/scribe.nvim](https://github.com/Ostralyan/scribe.nvim)
 - [VonHeikemen/searchbox.nvim](https://github.com/VonHeikemen/searchbox.nvim)
 - [GeekMasher/securitree.nvim](https://github.com/GeekMasher/securitree.nvim)
+- [mvaldes14/terraform.nvim](https://github.com/mvaldes14/terraform.nvim)
 - [cnshsliu/smp.nvim](https://github.com/cnshsliu/smp.nvim)
 - [andreadev-it/timetrap.nvim](https://github.com/andreadev-it/timetrap.nvim)
 - [arnarg/todo-prompt.nvim](https://github.com/arnarg/todo-prompt.nvim)
