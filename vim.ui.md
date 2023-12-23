@@ -39,7 +39,7 @@ local function override_ui_input()
         },
       },
       win_options = {
-        winhighlight = "Normal:Normal,FloatBorder:Normal",
+        winhighlight = "NormalFloat:Normal,FloatBorder:Normal",
       },
     }, {
       default_value = default_value,
@@ -116,7 +116,7 @@ local function override_ui_select()
         },
       },
       win_options = {
-        winhighlight = "Normal:Normal,FloatBorder:Normal",
+        winhighlight = "NormalFloat:Normal,FloatBorder:Normal",
       },
       zindex = 999,
     }
