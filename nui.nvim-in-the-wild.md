@@ -52,6 +52,7 @@ _(sorted alphabetically by the repository name)_
 - [alexzanderr/nvim-treesitter-statusline](https://github.com/alexzanderr/nvim-treesitter-statusline)
 - [garchomp-game/nvim-typing-game](https://github.com/garchomp-game/nvim-typing-game)
 - [shunsuke6/nvim-yoshi](https://github.com/shunsuke6/nvim-yoshi)
+- [ziontee113/ollama.nvim](https://github.com/ziontee113/ollama.nvim)
 - [aminroosta/openai.vim](https://github.com/aminroosta/openai.vim)
 - [vuki656/package-info.nvim](https://github.com/vuki656/package-info.nvim)
 - [jghauser/papis.nvim](https://github.com/jghauser/papis.nvim)
