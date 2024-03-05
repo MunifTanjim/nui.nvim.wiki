@@ -19,6 +19,7 @@ _(sorted alphabetically by the repository name)_
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
 - [SCJangra/files-nvim](https://github.com/SCJangra/files-nvim)
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
+- [archibate/genius.nvim](https://github.com/archibate/genius.nvim)
 - [topaxi/gh-actions.nvim](https://github.com/topaxi/gh-actions.nvim)
 - [harrisoncramer/gitlab.nvim](https://github.com/harrisoncramer/gitlab.nvim)
 - [0ql/google_search.nvim](https://github.com/0ql/google_search.nvim)
