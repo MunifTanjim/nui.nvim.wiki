@@ -23,6 +23,7 @@ _(sorted alphabetically by the repository name)_
 - [topaxi/gh-actions.nvim](https://github.com/topaxi/gh-actions.nvim)
 - [harrisoncramer/gitlab.nvim](https://github.com/harrisoncramer/gitlab.nvim)
 - [0ql/google_search.nvim](https://github.com/0ql/google_search.nvim)
+- [WhiteBlackGoose/gpt4all.nvim](https://github.com/WhiteBlackGoose/gpt4all.nvim)
 - [m4xshen/hardtime.nvim](https://github.com/m4xshen/hardtime.nvim)
 - [jellydn/hurl.nvim](https://github.com/jellydn/hurl.nvim)
 - [smzm/hydrovim](https://github.com/smzm/hydrovim)
