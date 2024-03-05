@@ -74,5 +74,6 @@ _(sorted alphabetically by the repository name)_
 - [yuki-yano/tsnip.nvim](https://github.com/yuki-yano/tsnip.nvim)
 - [loganswartz/updoc.nvim](https://github.com/loganswartz/updoc.nvim)
 - [piersolenski/wtf.nvim](https://github.com/piersolenski/wtf.nvim)
+- [wojciech-kulik/xcodebuild.nvim](https://github.com/wojciech-kulik/xcodebuild.nvim)
 - [Mythos-404/xmake.nvim](https://github.com/Mythos-404/xmake.nvim)
 - [fhill2/xplr.nvim](https://github.com/fhill2/xplr.nvim)
