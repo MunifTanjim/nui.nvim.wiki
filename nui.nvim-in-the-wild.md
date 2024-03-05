@@ -4,6 +4,7 @@ _(sorted alphabetically by the repository name)_
 - [yuki-yano/ai-review.nvim](https://github.com/yuki-yano/ai-review.nvim)
 - [ardanlabs/ardango.nvim](https://github.com/ardanlabs/ardango.nvim)
 - [MaximilianLloyd/ascii.nvim](https://github.com/MaximilianLloyd/ascii.nvim)
+- [OlegGulevskyy/better-ts-errors.nvim](https://github.com/OlegGulevskyy/better-ts-errors.nvim)
 - [nagy135/capture-nvim](https://github.com/nagy135/capture-nvim)
 - [jackMort/ChatGPT.nvim](https://github.com/jackMort/ChatGPT.nvim)
 - [dpayne/CodeGPT.nvim](https://github.com/dpayne/CodeGPT.nvim)
