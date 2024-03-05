@@ -62,6 +62,7 @@ _(sorted alphabetically by the repository name)_
 - [vonPB/qt.nvim](https://github.com/vonPB/qt.nvim)
 - [amitds1997/remote-nvim.nvim](https://github.com/amitds1997/remote-nvim.nvim)
 - [nvim-neorocks/rocks.nvim](https://github.com/nvim-neorocks/rocks.nvim)
+- [Partysun/rupilot.nvim](https://github.com/Partysun/rupilot.nvim)
 - [madskjeldgaard/sc-scratchpad.nvim](https://github.com/madskjeldgaard/sc-scratchpad.nvim)
 - [Ostralyan/scribe.nvim](https://github.com/Ostralyan/scribe.nvim)
 - [VonHeikemen/searchbox.nvim](https://github.com/VonHeikemen/searchbox.nvim)
