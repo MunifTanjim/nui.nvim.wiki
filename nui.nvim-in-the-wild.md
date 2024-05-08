@@ -48,6 +48,7 @@ _(sorted alphabetically by the repository name)_
 - [kndndrj/nvim-dbee](https://github.com/kndndrj/nvim-dbee)
 - [dgrbrady/nvim-docker](https://github.com/dgrbrady/nvim-docker)
 - [olrtg/nvim-i18n](https://github.com/olrtg/nvim-i18n)
+- [nvim-java/nvim-java](https://github.com/nvim-java/nvim-java)
 - [martineausimon/nvim-lilypond-suite](https://github.com/martineausimon/nvim-lilypond-suite)
 - [jameshiew/nvim-magic](https://github.com/jameshiew/nvim-magic)
 - [SmiteshP/nvim-navbuddy](https://github.com/SmiteshP/nvim-navbuddy)
