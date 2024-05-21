@@ -42,6 +42,7 @@ _(sorted alphabetically by the repository name)_
 - [dense-analysis/neural](https://github.com/dense-analysis/neural)
 - [folke/noice.nvim](https://github.com/folke/noice.nvim)
 - [dbinagi/nomodoro](https://github.com/dbinagi/nomodoro)
+- [ChristianChiarulli/nostr.nvim](https://github.com/ChristianChiarulli/nostr.nvim)
 - [grapp-dev/nui-components.nvim](https://github.com/grapp-dev/nui-components.nvim)
 - [52617365/nvimanki](https://github.com/52617365/nvimanki)
 - [martineausimon/nvim-bard](https://github.com/martineausimon/nvim-bard)
