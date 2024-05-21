@@ -21,6 +21,7 @@ _(sorted alphabetically by the repository name)_
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
 - [SCJangra/files-nvim](https://github.com/SCJangra/files-nvim)
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
+- [SuperBo/fugit2.nvim](https://github.com/SuperBo/fugit2.nvim)
 - [archibate/genius.nvim](https://github.com/archibate/genius.nvim)
 - [topaxi/gh-actions.nvim](https://github.com/topaxi/gh-actions.nvim)
 - [harrisoncramer/gitlab.nvim](https://github.com/harrisoncramer/gitlab.nvim)
