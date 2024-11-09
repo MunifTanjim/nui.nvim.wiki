@@ -19,6 +19,7 @@ _(sorted alphabetically by the repository name)_
 - [stevearc/dressing.nvim](https://github.com/stevearc/dressing.nvim)
 - [google/executor.nvim](https://github.com/google/executor.nvim)
 - [MunifTanjim/exrc.nvim](https://github.com/MunifTanjim/exrc.nvim)
+- [neo451/feed.nvim](https://github.com/neo451/feed.nvim)
 - [SCJangra/files-nvim](https://github.com/SCJangra/files-nvim)
 - [VonHeikemen/fine-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)
 - [SuperBo/fugit2.nvim](https://github.com/SuperBo/fugit2.nvim)
